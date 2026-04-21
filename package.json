@@ -1,0 +1,32 @@
+{
+  "name": "kling-auth",
+  "version": "1.0.0",
+  "description": "Pure HTTP login and signup for Kling.ai. Depends on kling-captcha for the sliding captcha.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "src/"
+  ],
+  "scripts": {
+    "login": "node examples/login.js",
+    "register": "node examples/register.js"
+  },
+  "keywords": [
+    "kling",
+    "kling-ai",
+    "login",
+    "signup",
+    "register",
+    "auth"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "kling-captcha": "file:../kling-captcha"
+  },
+  "optionalDependencies": {
+    "imap-simple": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
